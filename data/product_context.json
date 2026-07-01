@@ -1,0 +1,77 @@
+{
+  "product": {
+    "name": "SupportBot AI",
+    "tagline": "Intelligent customer support that learns and scales with your business",
+    "version": "1.0 (planning phase)",
+    "category": "AI-Powered Customer Support Automation"
+  },
+  "company": {
+    "name": "Meridian Software",
+    "founded": 2021,
+    "employees": 45,
+    "funding_stage": "Series A",
+    "funding_raised_usd": 8500000
+  },
+  "market": {
+    "tam_usd_billions": 15.6,
+    "sam_usd_billions": 4.2,
+    "som_usd_billions": 0.3,
+    "cagr_percent": 23.1,
+    "source": "Synthetic market estimate for learning exercise"
+  },
+  "user_segments": [
+    {
+      "segment": "SMB Support Managers",
+      "size_estimate": 120000,
+      "pain_points": [
+        "Team handles 500+ tickets/week with 3-5 agents",
+        "Average first-response time exceeds 4 hours",
+        "Repetitive L1 queries consume 60% of agent time"
+      ],
+      "willingness_to_pay_monthly_usd": "200-500"
+    },
+    {
+      "segment": "Mid-Market CX Directors",
+      "size_estimate": 35000,
+      "pain_points": [
+        "Scaling support without linear headcount growth",
+        "Inconsistent response quality across agents",
+        "Lack of actionable analytics on support trends"
+      ],
+      "willingness_to_pay_monthly_usd": "800-2500"
+    },
+    {
+      "segment": "E-Commerce Operations Leads",
+      "size_estimate": 80000,
+      "pain_points": [
+        "Seasonal volume spikes overwhelm the team",
+        "Order-status and return queries are highly automatable",
+        "Current chatbot solutions feel robotic to customers"
+      ],
+      "willingness_to_pay_monthly_usd": "300-1000"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "ZenAssist",
+      "strength": "Strong brand and large enterprise install base",
+      "weakness": "Expensive, slow to add AI features"
+    },
+    {
+      "name": "QuickReply.io",
+      "strength": "Easy setup, generous free tier",
+      "weakness": "Limited NLP accuracy, English-only"
+    },
+    {
+      "name": "HelpStream AI",
+      "strength": "Advanced sentiment analysis and routing",
+      "weakness": "Complex onboarding, requires dedicated admin"
+    }
+  ],
+  "technical_landscape": {
+    "llm_options": ["GPT-4 class models", "Open-source fine-tuned models"],
+    "deployment": "Cloud-hosted SaaS with optional on-premise for enterprise",
+    "integrations_required": ["Zendesk", "Freshdesk", "Intercom", "Slack", "Email"],
+    "data_privacy": "SOC 2 Type II compliance targeted within 12 months"
+  }
+}
